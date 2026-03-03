@@ -1,0 +1,4 @@
+name: research_agent
+description: Specialized agent for analyzing web content and extracting
+  insights, patterns, and key information.
+sub_agents: []

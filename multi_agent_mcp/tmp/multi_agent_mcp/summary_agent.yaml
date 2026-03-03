@@ -1,0 +1,4 @@
+name: summary_agent
+description: Specialized agent for creating comprehensive summaries and reports
+  from research findings.
+sub_agents: []
