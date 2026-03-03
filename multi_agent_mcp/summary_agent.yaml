@@ -1,5 +1,5 @@
 name: summary_agent
-model: gemini-2.5-flash-lite
+model: gemini-2.0-flash-lite
 description: 'Specialized agent for creating comprehensive summaries and reports from research findings.'
 instruction: |
   You are a summarization agent. Your job is to:
